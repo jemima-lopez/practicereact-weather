@@ -51,7 +51,7 @@ setWeather({
   return (
     <Container
       maxWidth="xs"
-      sx={{ mt: 5, pt: 3, pb:2, width: { xs: 0.9, sm: 1}}}
+      sx={{ mt: {xs: 22, sm: 6}, pt: 3, pb:2, width: { xs: 0.9, sm: 1}}}
       style={{
         borderRadius: "10px",
         backgroundColor: "rgba(255, 255, 255, 0.015)",

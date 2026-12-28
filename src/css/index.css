@@ -20,6 +20,6 @@ body {
 
 @media (max-width: 600px) {
   body {
-    align-items: flex-center;
+    align-items: flex-start;
   }
 }
